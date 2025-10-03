@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Pasta_Timer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="e00-Df-yPj">
+                                <rect key="frame" x="0.0" y="96" width="414" height="732"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Hnl-1Q-ZNt" userLabel="textView">
+                                        <rect key="frame" x="0.0" y="0.0" width="414" height="27.5"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Which one do you want to cook?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tOi-hM-5ps">
+                                                <rect key="frame" x="38" y="0.0" width="338" height="27.5"/>
+                                                <fontDescription key="fontDescription" name="Futura-Medium" family="Futura" pointSize="21"/>
+                                                <color key="textColor" red="0.1843137255" green="0.32156862749999998" blue="0.28627450980000002" alpha="1" colorSpace="calibratedRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstItem="tOi-hM-5ps" firstAttribute="top" secondItem="Hnl-1Q-ZNt" secondAttribute="top" id="M0I-V8-gGG"/>
+                                            <constraint firstItem="tOi-hM-5ps" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Hnl-1Q-ZNt" secondAttribute="leading" constant="20" symbolic="YES" id="ORR-dk-Hat"/>
+                                            <constraint firstAttribute="height" constant="27.329999999999998" id="Ouk-0L-zYF"/>
+                                            <constraint firstItem="tOi-hM-5ps" firstAttribute="leading" secondItem="Hnl-1Q-ZNt" secondAttribute="leading" constant="38" id="den-Qx-A0a"/>
+                                            <constraint firstAttribute="bottom" secondItem="tOi-hM-5ps" secondAttribute="bottom" id="dn0-Cu-n46"/>
+                                            <constraint firstAttribute="trailing" secondItem="tOi-hM-5ps" secondAttribute="trailing" constant="38" id="sYe-4p-kKb"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xac-Hl-0aq" userLabel="pastaView">
+                                        <rect key="frame" x="0.0" y="27.5" width="414" height="604.5"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="R9o-y8-gYD">
+                                                <rect key="frame" x="50" y="50" width="314" height="504.5"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="im7-qr-g5o" userLabel="firstTwo">
+                                                        <rect key="frame" x="0.0" y="0.0" width="314" height="252"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" restorationIdentifier="fusilli" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="f0O-8D-M0s" userLabel="fusilli">
+                                                                <rect key="frame" x="0.0" y="0.0" width="147" height="252"/>
+                                                                <subviews>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="fusilli" translatesAutoresizingMaskIntoConstraints="NO" id="JJ2-q9-WiV">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="147" height="207.5"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="height" constant="207.5" id="kp4-Ud-MmL"/>
+                                                                        </constraints>
+                                                                    </imageView>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ELE-zf-J8I">
+                                                                        <rect key="frame" x="18" y="217.5" width="111" height="34.5"/>
+                                                                        <color key="tintColor" red="0.36862745098039218" green="0.57647058823529407" blue="0.42352941176470588" alpha="1" colorSpace="calibratedRGB"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="plain" title="Cook Fusilli" cornerStyle="capsule">
+                                                                            <backgroundConfiguration key="background">
+                                                                                <color key="backgroundColor" red="0.44705882349999998" green="0.13725490200000001" blue="0.13725490200000001" alpha="1" colorSpace="calibratedRGB"/>
+                                                                            </backgroundConfiguration>
+                                                                        </buttonConfiguration>
+                                                                        <connections>
+                                                                            <action selector="pastaSelected:" destination="BYZ-38-t0r" eventType="touchUpInside" id="WbA-oL-85E"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="4SR-oe-5mu" userLabel="penne">
+                                                                <rect key="frame" x="167" y="0.0" width="147" height="252"/>
+                                                                <subviews>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="penne" translatesAutoresizingMaskIntoConstraints="NO" id="6ak-ln-U4b">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="147" height="207.5"/>
+                                                                    </imageView>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YtE-1T-fla">
+                                                                        <rect key="frame" x="15.5" y="217.5" width="116" height="34.5"/>
+                                                                        <color key="tintColor" red="0.18431372549019609" green="0.32156862745098036" blue="0.28627450980392155" alpha="1" colorSpace="calibratedRGB"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="plain" title="Cook Penne" cornerStyle="capsule">
+                                                                            <backgroundConfiguration key="background">
+                                                                                <color key="backgroundColor" red="1" green="0.79607843140000001" blue="0.3803921569" alpha="1" colorSpace="calibratedRGB"/>
+                                                                            </backgroundConfiguration>
+                                                                        </buttonConfiguration>
+                                                                        <connections>
+                                                                            <action selector="pastaSelected:" destination="BYZ-38-t0r" eventType="touchUpInside" id="SRG-ek-hlg"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                        </subviews>
+                                                        <constraints>
+                                                            <constraint firstItem="YtE-1T-fla" firstAttribute="centerY" secondItem="ELE-zf-J8I" secondAttribute="centerY" id="WzP-X5-m3V"/>
+                                                        </constraints>
+                                                    </stackView>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="M4a-Cc-mIO" userLabel="second Two">
+                                                        <rect key="frame" x="0.0" y="252" width="314" height="252.5"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="50s-5q-ji6" userLabel="farfelle">
+                                                                <rect key="frame" x="0.0" y="0.0" width="147" height="252.5"/>
+                                                                <subviews>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="farfelle" translatesAutoresizingMaskIntoConstraints="NO" id="2wT-Uq-hgP">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="147" height="208"/>
+                                                                    </imageView>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5RH-Tb-nMd">
+                                                                        <rect key="frame" x="11.5" y="218" width="124" height="34.5"/>
+                                                                        <color key="tintColor" red="0.44705882352941173" green="0.13725490196078433" blue="0.13725490196078433" alpha="1" colorSpace="calibratedRGB"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="plain" title="Cook Farfelle" cornerStyle="capsule">
+                                                                            <backgroundConfiguration key="background">
+                                                                                <color key="backgroundColor" red="0.36862745099999999" green="0.57647058819999997" blue="0.42352941179999998" alpha="1" colorSpace="calibratedRGB"/>
+                                                                            </backgroundConfiguration>
+                                                                        </buttonConfiguration>
+                                                                        <connections>
+                                                                            <action selector="pastaSelected:" destination="BYZ-38-t0r" eventType="touchUpInside" id="qYb-nK-cgT"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="z0r-UC-VuY" userLabel="spagetti">
+                                                                <rect key="frame" x="167" y="0.0" width="147" height="252.5"/>
+                                                                <subviews>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="spagetti" translatesAutoresizingMaskIntoConstraints="NO" id="SO6-Sr-7pe">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="147" height="208"/>
+                                                                    </imageView>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Scx-Ew-I4f">
+                                                                        <rect key="frame" x="7.5" y="218" width="132" height="34.5"/>
+                                                                        <color key="tintColor" red="1" green="0.79607843137254897" blue="0.38039215686274508" alpha="1" colorSpace="calibratedRGB"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="plain" title="Cook Spagetti" cornerStyle="capsule">
+                                                                            <backgroundConfiguration key="background">
+                                                                                <color key="backgroundColor" red="0.1843137255" green="0.32156862749999998" blue="0.28627450980000002" alpha="1" colorSpace="calibratedRGB"/>
+                                                                            </backgroundConfiguration>
+                                                                        </buttonConfiguration>
+                                                                        <connections>
+                                                                            <action selector="pastaSelected:" destination="BYZ-38-t0r" eventType="touchUpInside" id="PdT-Df-2eu"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                        </subviews>
+                                                        <constraints>
+                                                            <constraint firstItem="Scx-Ew-I4f" firstAttribute="centerY" secondItem="5RH-Tb-nMd" secondAttribute="centerY" id="egs-O9-mPq"/>
+                                                        </constraints>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="R9o-y8-gYD" secondAttribute="bottom" constant="50" id="EXh-XM-eqb"/>
+                                            <constraint firstItem="R9o-y8-gYD" firstAttribute="leading" secondItem="xac-Hl-0aq" secondAttribute="leading" constant="50" id="VMG-jo-is3"/>
+                                            <constraint firstItem="R9o-y8-gYD" firstAttribute="top" secondItem="xac-Hl-0aq" secondAttribute="top" constant="50" id="VUz-E0-AJ9"/>
+                                            <constraint firstAttribute="trailing" secondItem="R9o-y8-gYD" secondAttribute="trailing" constant="50" id="tI7-HW-Bpf"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lhF-pk-H9a" userLabel="progressView">
+                                        <rect key="frame" x="0.0" y="632" width="414" height="100"/>
+                                        <subviews>
+                                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="7Vq-sy-ppN">
+                                                <rect key="frame" x="20" y="48" width="374" height="4"/>
+                                                <color key="progressTintColor" red="0.44705882349999998" green="0.13725490200000001" blue="0.13725490200000001" alpha="1" colorSpace="calibratedRGB"/>
+                                                <color key="trackTintColor" red="0.87095523958391596" green="0.225459665986014" blue="0.20502697367832168" alpha="0.52325148809523814" colorSpace="calibratedRGB"/>
+                                            </progressView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="7Vq-sy-ppN" secondAttribute="trailing" constant="20" symbolic="YES" id="0Km-oL-cQN"/>
+                                            <constraint firstItem="7Vq-sy-ppN" firstAttribute="top" secondItem="lhF-pk-H9a" secondAttribute="top" constant="48" id="Vhf-fA-BMx"/>
+                                            <constraint firstAttribute="bottom" secondItem="7Vq-sy-ppN" secondAttribute="bottom" constant="48" id="dff-kv-3k7"/>
+                                            <constraint firstAttribute="height" constant="100" id="fnA-zJ-dSl"/>
+                                            <constraint firstItem="7Vq-sy-ppN" firstAttribute="leading" secondItem="lhF-pk-H9a" secondAttribute="leading" constant="20" symbolic="YES" id="lIB-EG-blv"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="lhF-pk-H9a" firstAttribute="leading" secondItem="e00-Df-yPj" secondAttribute="leading" id="3e6-Jp-b1Q"/>
+                                    <constraint firstItem="lhF-pk-H9a" firstAttribute="top" secondItem="xac-Hl-0aq" secondAttribute="bottom" id="Owr-Fs-LQd"/>
+                                    <constraint firstAttribute="trailing" secondItem="lhF-pk-H9a" secondAttribute="trailing" id="Sxf-ve-2V5"/>
+                                    <constraint firstAttribute="bottom" secondItem="lhF-pk-H9a" secondAttribute="bottom" id="cIc-Hg-LjV"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="e00-Df-yPj" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="Cgk-uY-YHC"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="e00-Df-yPj" secondAttribute="bottom" id="G9A-s0-072"/>
+                            <constraint firstItem="e00-Df-yPj" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="LuW-4c-IDB"/>
+                            <constraint firstItem="e00-Df-yPj" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="e9Z-jh-tef"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="bigTitle" destination="tOi-hM-5ps" id="aej-rE-Rcs"/>
+                        <outlet property="progressBar" destination="7Vq-sy-ppN" id="KwQ-4w-zdr"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5.343511450381679" y="-2.1126760563380285"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="farfelle" width="341" height="341"/>
+        <image name="fusilli" width="341" height="341"/>
+        <image name="penne" width="341" height="341"/>
+        <image name="spagetti" width="341" height="341"/>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
